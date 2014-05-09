@@ -13,3 +13,7 @@ httpd -V | egrep "(HTTPD\_ROOT|SERVER\_CONFIG\_FILE)"
 ```
 ##### 결론
 `/private/etc/apache2/httpd.conf` 파일이 쓰이고 있음.
+
+***
+##### 출처
+* http://jmnote.com/wiki/Httpd.conf%EC%9D%98_%EC%9C%84%EC%B9%98
