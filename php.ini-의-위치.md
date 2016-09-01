@@ -34,4 +34,4 @@ Configuration File (php.ini) Path: /opt/local/etc/php5
 -> php.ini은 /opt/loca/etc/php5에 잇는것을 사용하고 있다.
 
 # 참고
-* http://jmnote.com/wiki/Php.ini%EC%9D%98_%EC%9C%84%EC%B9%98
+* http://zetawiki.com/wiki/Php.ini의_위치
